@@ -1,0 +1,38 @@
+*{
+    box-sizing:border-box;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    margin-top: 70px;
+}
+img{
+    max-width:300%;
+    display:block;
+    margin-left: 350px;
+    margin-right: auto;
+    
+}
+
+h1 {
+    text-align: center;
+}
+
+p {
+    display:block;
+    margin-left: auto;
+    margin-right: 600px;
+    width:auto;
+}
+
+.container {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    height: 5px;
+}
+
+.body {
+    display: flex;
+    align-items: center;
+    gap:20px;
+}
+
